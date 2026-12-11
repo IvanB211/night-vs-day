@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+pyarrow
+openpyxl
+jinja2
+wrds
