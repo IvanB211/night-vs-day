@@ -64,7 +64,7 @@ A sell-off is a fall of at least twice the stock's usual daily move (2 standard 
 
 Isaiah, Helen, Kairi, Bruno and Ivan.
 
-My part: I proposed the project, framed the three theories, coded trade ideas, and presented the theory and the conclusions.
+My part: I proposed the project, framed the three theories, helped code trade ideas, and presented the theory and the conclusions.
 
 ## Key papers
 
